@@ -41,7 +41,7 @@ class Authorization extends React.Component {
     return(
     <div>
         <div className="container">
-            <div className="jumbotron">
+            <div className="panel">
             {this.state.login &&
                 <Error loginok = {this.state.login}/>
             }

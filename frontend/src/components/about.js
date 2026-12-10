@@ -67,7 +67,7 @@ class About extends React.Component {
 
   render() {
     return (
-      <div className="jumbotron zukabout">
+      <div className="panel zukabout">
         <div className="heading" onMouseMove={this.onMouseMove} onTouchMove={this.onTouchMove}>
           <h1 className="typo" contentEditable suppressContentEditableWarning spellCheck={false}>by Zuk</h1>
         </div>
