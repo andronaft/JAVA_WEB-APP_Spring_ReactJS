@@ -2,7 +2,7 @@ import React from "react";
 
 const FormCancelConf = props => (
     <form onSubmit={props.cancelConf}>
-        <div className="form-group mt-5">
+        <div className="mb-3 mt-5">
             <input type="hidden" name="conference_id" value={props.conference_id}/>
             <input type="hidden" name="id_admin" value={props.id_admin}/>
             <input type="password" className="form-control" required name="password" placeholder="password"/>

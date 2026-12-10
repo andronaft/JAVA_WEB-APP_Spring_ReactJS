@@ -14,9 +14,9 @@ class App extends React.Component {
     return(
       <div>
         <header>
-            <nav className="navbar navbar-expand-lg navbar-light bg-light">
+            <nav className="navbar navbar-expand-lg bg-light px-3">
             <div className="navbar-collapse" id="navbarSupportedContent">
-              <ul className="navbar-nav mr-auto">
+              <ul className="navbar-nav me-auto">
               <li className="nav-item"><LinkBtn to="/" label={'Account'} /></li>
               <li className="nav-item"><LinkBtn to="/conference" label={'Conferences'} /></li>
               <li className="nav-item"><LinkBtn to="/authorization" label={'Authorization'}/></li>

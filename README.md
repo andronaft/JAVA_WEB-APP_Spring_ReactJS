@@ -9,7 +9,7 @@ sign up and join them, and an admin creates, reschedules and cancels them.
 
 * **Java 17 / Spring Boot 4** – REST API, `JdbcTemplate` DAOs, transactions
 * **H2** (in-memory, default) or **PostgreSQL**
-* **React 18** (Create React App) – single page client, built into `src/main/resources/static`
+* **React 19** (Create React App) with **Bootstrap 5** – single page client, built into `src/main/resources/static`
 * **Maven**, **JUnit 5 / MockMvc**, **Jest / React Testing Library**, **GitHub Actions**
 
 ---

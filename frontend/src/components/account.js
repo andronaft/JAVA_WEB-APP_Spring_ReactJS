@@ -36,7 +36,7 @@ class Account extends React.Component {
 
     const mes = "You must log in for view information";
     return(
-        <div className="container jumbotron">
+        <div className="container panel">
             {!this.state.id &&
                 <div>
                 <Error errorr = {mes}/>
@@ -44,11 +44,11 @@ class Account extends React.Component {
             }
             {this.state.id &&
                 <div className="acc">
-                   <div><span className="badge badge-secondary">Login:</span> {this.state.data.login} Id({this.state.data.id}) {this.state.data.role}</div>
-                   <div><span className="badge badge-secondary">First Name:</span> {this.state.data.firstName}</div>
-                   <div><span className="badge badge-secondary">Last Name:</span> {this.state.data.lastName}</div>
-                   <div><span className="badge badge-secondary">Birthday:</span> {this.state.data.birthDay}</div>
-                   <div><span className="badge badge-secondary">Join conference:</span> {this.state.data.id_conference_participant}</div>
+                   <div><span className="badge text-bg-secondary">Login:</span> {this.state.data.login} Id({this.state.data.id}) {this.state.data.role}</div>
+                   <div><span className="badge text-bg-secondary">First Name:</span> {this.state.data.firstName}</div>
+                   <div><span className="badge text-bg-secondary">Last Name:</span> {this.state.data.lastName}</div>
+                   <div><span className="badge text-bg-secondary">Birthday:</span> {this.state.data.birthDay}</div>
+                   <div><span className="badge text-bg-secondary">Join conference:</span> {this.state.data.id_conference_participant}</div>
                    <button className="btn btn-secondary mt-3" onClick={this.logout}>Log out</button>
                 </div>
             }

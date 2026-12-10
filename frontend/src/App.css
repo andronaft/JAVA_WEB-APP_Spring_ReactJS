@@ -149,6 +149,8 @@ button:active {
 }
 .newconf a{
     color: #fff;
+    /* Bootstrap 5 gives .nav-link its padding only inside .nav; keep the Bootstrap 4 click area. */
+    padding: .5rem 1rem;
 }
 
 .acc { 
@@ -184,4 +186,17 @@ button:active {
   text-align: center;
   text-transform: uppercase;
   transition: color 0.1s linear;
+}
+
+/* Grey content box. Bootstrap 5 dropped .jumbotron, this keeps its Bootstrap 4 look. */
+.panel {
+  padding: 2rem 1rem;
+  margin-bottom: 2rem;
+  background-color: #e9ecef;
+  border-radius: .3rem;
+}
+@media (min-width: 576px) {
+  .panel {
+    padding: 4rem 2rem;
+  }
 }

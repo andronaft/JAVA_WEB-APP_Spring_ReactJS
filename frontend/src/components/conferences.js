@@ -90,7 +90,7 @@ class Conferences extends React.Component {
         return(
             <div className="card" key={item.id}>
                 <div className="card-body">
-                    <h5 className="card-title"> conference name: {item.name} id: <span className="badge badge-secondary">{item.id}</span></h5>
+                    <h5 className="card-title"> conference name: {item.name} id: <span className="badge text-bg-secondary">{item.id}</span></h5>
                     <h6 className="card-subtitle mb-2 text-muted">name of room: {item.name_room}</h6>
                     <h6 className="card-subtitle mb-2 text-muted">participants: {item.amount_participant}/{item.capacity_room}</h6>
                     <h6 className="card-subtitle mb-2 text-muted">{item.datee} {item.timee}</h6>
@@ -128,7 +128,7 @@ class Conferences extends React.Component {
     return <div>
                 <Error errorr = {this.state.error}/>
                 {user_role &&
-                    <div className="badge badge-primary newconf"><LinkBtn to="/creatConference" label={'new conference'} /></div>
+                    <div className="badge text-bg-primary newconf"><LinkBtn to="/creatConference" label={'new conference'} /></div>
                 }
                 {list}
             </div>;
